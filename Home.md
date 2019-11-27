@@ -1,1 +1,1 @@
-Welcome to the Ameglian-Major-Cow wiki!
+Welcome to the Fear and Loathing in IT Hell wiki!
